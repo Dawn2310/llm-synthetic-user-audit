@@ -1,0 +1,13 @@
+{
+  "scenarios_with_A_first": 9,
+  "human_mean_first_option_rate": 0.5173913043478262,
+  "llm_mean_first_option_rate_same_order": 0.6326086956520739,
+  "pearson_r": 0.7738507220387909,
+  "pearson_p": 1.4787035119421283e-05,
+  "same_majority": 17,
+  "llm_ties": 0,
+  "mae": 0.1547101449275522,
+  "llm_decisiveness": 0.5043478260869305,
+  "pearson_surs_abs_error": 0.122041104568062,
+  "pearson_surs_abs_error_p": 0.5790795813171085
+}

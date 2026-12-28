@@ -1,0 +1,4 @@
+contrast,mae_difference,scenario_band_low,scenario_band_high,scenarios_with_lower_error
+biographical_minus_demographic,-0.06358695652173911,-0.12174592391304348,-0.0054347826086956425,16
+interview_minus_demographic,-0.042663043478260866,-0.10706521739130437,0.019300271739130362,14
+interview_minus_biographical,0.020923913043478255,-0.0021739130434782665,0.04456521739130435,8

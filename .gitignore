@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# New collection runs and survey responses
+data/*.db
+survey/*.jsonl

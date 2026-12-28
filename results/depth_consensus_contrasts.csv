@@ -1,0 +1,4 @@
+from_depth,to_depth,n_pairs,difference,profile_band95_low,profile_band95_high
+demographic,biographical,920,-0.0826086956522,-0.122826086957,-0.0445652173913
+demographic,interview,920,-0.116304347826,-0.165217391304,-0.0728260869565
+biographical,interview,920,-0.0336956521739,-0.0652173913043,-0.00217391304348

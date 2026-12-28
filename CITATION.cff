@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Consistent Is Not Correct: Auditing Large Language Model Synthetic Users for Text-Based A/B Testing"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Luong Hai Dang
+    affiliation: FPT University
+    orcid: "https://orcid.org/0009-0004-6155-5437"
+date-released: "2026-12-28"
+repository-code: "https://github.com/Dawn2310/llm-synthetic-user-audit"
+license: MIT
+keywords:
+  - large language models
+  - synthetic users
+  - A/B testing
+  - reliability
+  - human alignment

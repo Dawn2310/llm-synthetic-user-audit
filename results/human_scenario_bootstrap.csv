@@ -1,0 +1,5 @@
+resampling,metric,seed,B,valid,degenerate,exploratory95_low,exploratory95_high
+scenario_pairs,pearson,20260931,10000,10000,0,-0.0728783883635,0.712329371211
+scenario_pairs,spearman,20260931,10000,10000,0,-0.224951099917,0.690412061541
+domain_stratified_scenario_pairs,pearson,20260932,10000,10000,0,-0.0743457514984,0.70817603558
+domain_stratified_scenario_pairs,spearman,20260932,10000,10000,0,-0.23076465684,0.682990104502

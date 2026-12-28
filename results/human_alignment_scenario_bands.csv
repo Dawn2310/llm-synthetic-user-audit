@@ -1,0 +1,11 @@
+tier,n_scenarios,metric,seed,B,estimate,exploratory95_low,exploratory95_high,status
+All,23,same_majority,20260933,10000,0.826086956522,0.652173913043,0.95652173913,scenario composition sensitivity only; High n=4 especially fragile
+All,23,abs_error_primary,20260933,10000,0.140760869565,0.101902173913,0.183154438406,scenario composition sensitivity only; High n=4 especially fragile
+All,23,human_consensus,20260933,10000,0.323913043478,0.253260869565,0.395652173913,scenario composition sensitivity only; High n=4 especially fragile
+High,4,same_majority,20260933,10000,0.75,0.25,1,scenario composition sensitivity only; High n=4 especially fragile
+High,4,abs_error_primary,20260933,10000,0.264583333333,0.158854166667,0.361458333333,scenario composition sensitivity only; High n=4 especially fragile
+High,4,human_consensus,20260933,10000,0.33125,0.1,0.5625,scenario composition sensitivity only; High n=4 especially fragile
+Moderate,17,same_majority,20260933,10000,0.941176470588,0.823529411765,1,scenario composition sensitivity only; High n=4 especially fragile
+Moderate,17,abs_error_primary,20260933,10000,0.106004901961,0.0714460784314,0.141421568627,scenario composition sensitivity only; High n=4 especially fragile
+Moderate,17,human_consensus,20260933,10000,0.342647058824,0.266176470588,0.417647058824,scenario composition sensitivity only; High n=4 especially fragile
+Low,2,all,20260933,0,,,,no bootstrap band for Low n=2

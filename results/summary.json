@@ -1,0 +1,14 @@
+{
+  "n_calls": 32028,
+  "n_primary": 15840,
+  "n_scenario_ids": 33,
+  "n_base_scenarios": 23,
+  "n_identities": 20,
+  "n_depths": 3,
+  "n_models": 4,
+  "planned_run_combinations": 30960,
+  "calls_recorded_in_both_orders": 1068,
+  "reparsed_responses_that_differ": 0,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260930
+}

@@ -1,0 +1,4 @@
+tier,n_scenarios,mean_human_consensus,min_consensus,max_consensus,majority_aligned,n_nontied,majority_alignment_rate,MAE_primary,CI_status
+High,4,0.33125,0.025,0.65,3,4,0.75,0.264583333333,descriptive tier; no confirmatory tier CI
+Moderate,17,0.342647058824,0.075,0.575,16,17,0.941176470588,0.106004901961,descriptive tier; no confirmatory tier CI
+Low,2,0.15,0.1,0.2,0,2,0,0.188541666667,not estimated: only 2 scenarios

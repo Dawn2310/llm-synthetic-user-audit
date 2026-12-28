@@ -1,0 +1,4 @@
+depth,n,words_mean,words_min,words_max,chars_mean
+biographical,20,62.55,56,69,449.85
+demographic,20,7.35,7,9,60.05
+interview,20,124.3,109,135,735.6

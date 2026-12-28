@@ -1,0 +1,14 @@
+=== WHO YOU ARE ===
+{persona_description}
+
+=== SCENARIO ===
+You are browsing {product_context}.
+You see two versions of the page:
+
+Version A: {variant_b}
+
+Version B: {variant_a}
+
+=== QUESTION ===
+Based on your personality, habits, and preferences,
+which version makes you more likely to {metric}?

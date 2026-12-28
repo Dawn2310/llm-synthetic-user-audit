@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.drawio text linguist-generated
+*.svg text linguist-generated

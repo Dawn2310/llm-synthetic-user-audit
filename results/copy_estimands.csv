@@ -1,0 +1,7 @@
+estimand,n_scenarios,n_test_ids,n_calls,P_A
+LLM pooled calls all COPY versions,7,9,8124,0.278434268833
+LLM pooled calls seven base COPY,7,7,6666,0.332283228323
+LLM equal seven base scenario pooled rates,7,7,6666,0.43302074453
+LLM equal seven base scenario equal-cell all calls,7,7,6666,0.433050595238
+LLM primary equal seven base scenarios run 1-2,7,7,3360,0.433928571429
+Human equal seven base scenario published rates,7,7,,0.558928571429
